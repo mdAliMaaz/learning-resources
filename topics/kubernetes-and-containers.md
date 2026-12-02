@@ -7,3 +7,4 @@
 - [Docker Container Metrics](https://jpetazzo.github.io/2013/10/08/docker-containers-metrics/)
 - [Pod Internals (iximiuz Labs)](https://labs.iximiuz.com/tutorials?category=linux)
 - [SRE Learning (LinkedIn School of SRE)](https://linkedin.github.io/school-of-sre/)
+- [Kubernetes Runs on Feedback Loops](https://arslan.io/2026/06/16/kubernetes-runs-on-feedback-loops/)

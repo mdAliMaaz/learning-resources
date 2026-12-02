@@ -18,3 +18,5 @@
 - [Compiler Optimizations: What Every Programmer Should Know](https://learn.microsoft.com/en-us/archive/msdn-magazine/2015/february/compilers-what-every-programmer-should-know-about-compiler-optimizations#wrapping-up)
 - [The Linux Kernel Module Programming Guide (LKMPG)](https://sysprog21.github.io/lkmpg/) — writing kernel modules for Linux
 - [Compiler Optimizations (Sergey Baziotis)](https://sbaziotis.com/compilers/compiler-opt.html)
+- [Operating Systems (CSL309)](https://www.youtube.com/playlist?list=PLDEblXlTiav-j26innOowF-S-i7-4zOcO)
+- [MIT 6.566 — Computer Systems Security, Spring 2026](https://www.youtube.com/playlist?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7)
