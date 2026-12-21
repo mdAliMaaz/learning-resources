@@ -11,3 +11,4 @@
 - [CMU 11-768 — AI Agents, Fall 2026](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM)
 - [Build a Large Language Model (From Scratch)](https://www.youtube.com/playlist?list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11)
 - [Claude Code Under the Hood — Frontend Masters](https://master.dev/courses/claude-code/claude-code-under-the-hood/)
+- [Transformer Explainer (Polo Club)](https://poloclub.github.io/transformer-explainer/)
