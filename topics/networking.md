@@ -5,3 +5,4 @@
 - [Building Blocks of TCP (HPBN)](https://hpbn.co/building-blocks-of-tcp/)
 - [WebSockets Mastery](https://websocket.org/)
 - [Container Networking From Scratch](https://labs.iximiuz.com/tutorials/container-networking-from-scratch)
+- [Linux Routing — Fundamental Concepts](https://linuxvox.com/blog/route-linux/#fundamental-concepts-of-linux-routing)

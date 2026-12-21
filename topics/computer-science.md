@@ -17,3 +17,7 @@ Foundations, theory, and general learning roadmaps.
 - [Web Dev Blogs (deepintodev)](https://www.deepintodev.com/)
 - [Algorithms Design (in C)](https://www.ime.usp.br/~pf/algorithms/) — USP course notes
 - [From Scratch: LLMs (ML and CS)](https://firstprinciplesapproach.dev/learn/llms-from-scratch/)
+- [Computation Structures — MIT OpenCourseWare](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v2/)
+- [CS401 — Computer Architecture and Assembly Language Programming](https://www.youtube.com/playlist?list=PLKyB9RYzaFRh9pYhDsTGXnDqRx0YZQFbn)
+- [MIT 6.004 — Computation Structures, Spring 2017](https://www.youtube.com/playlist?list=PLUl4u3cNGP62WVs95MNq3dQBqY2vGOtQ2)
+- [Implement From Scratch](https://website-seven-murex-43.vercel.app/)
